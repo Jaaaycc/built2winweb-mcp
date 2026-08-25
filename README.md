@@ -1,5 +1,7 @@
 # BuiltToWinWeb MCP Server
 
+[![smithery badge](https://smithery.ai/badge/camp52401/built2win)](https://smithery.ai/servers/camp52401/built2win)
+
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that lets an AI
 assistant search BuiltToWinWeb's services, industries, pricing and blog, read any page of
 the site as Markdown, and submit a project quote request.
