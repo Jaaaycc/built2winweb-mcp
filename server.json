@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.built2winweb/built2winweb",
+  "title": "BuiltToWinWeb",
+  "description": "Search BuiltToWinWeb's services, industries and blog. Flat-fee custom PHP sites for small business.",
+  "version": "2.0.0",
+  "websiteUrl": "https://built2winweb.com",
+  "icons": [
+    {
+      "src": "https://built2winweb.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://built2winweb.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://built2winweb.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "com.built2winweb": {
+        "serverCard": "https://built2winweb.com/.well-known/mcp.json",
+        "docs": "https://built2winweb.com/llms.txt",
+        "agentGuide": "https://built2winweb.com/AGENTS.md",
+        "openapi": "https://built2winweb.com/openapi.json",
+        "auth": "none; every read tool is public and unauthenticated",
+        "tools": [
+          "search_site",
+          "list_offerings",
+          "request_quote",
+          "get_services",
+          "get_pricing",
+          "get_contact",
+          "get_page_markdown"
+        ],
+        "ui": {
+          "protocol": "mcp-apps",
+          "resources": [
+            "ui://widget/search-results.html",
+            "ui://widget/pricing.html",
+            "ui://widget/offerings.html",
+            "ui://widget/contact.html"
+          ]
+        },
+        "license": "https://built2winweb.com/license.xml"
+      }
+    }
+  }
+}

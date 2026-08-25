@@ -1,0 +1,17 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Never belongs in a public repo — belt and braces, nothing here should
+# ever come near this directory in the first place.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+error_log
